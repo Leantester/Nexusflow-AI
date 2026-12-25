@@ -1,0 +1,6 @@
+{
+  "name": "NexusFlow AI - B2B Autonomous Operations",
+  "description": "AI workflow automation, quote preparation, and invoice exception handling for modern small businesses.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
